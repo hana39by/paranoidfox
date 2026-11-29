@@ -2,6 +2,8 @@
 
 # sleek-firefox-profile
 
+A simple, clean, private, and usable Firefox profile
+
 ![Firefox](https://img.shields.io/badge/Browser-Firefox-777777?style=flat-square&logo=firefoxbrowser&logoColor=white)
 ![Minimal](https://img.shields.io/badge/Design-Minimal-777777?style=flat-square)
 ![Clean](https://img.shields.io/badge/Experience-Clean-777777?style=flat-square)
@@ -9,9 +11,9 @@
 
 ![Privacy](https://img.shields.io/badge/Privacy-444444?style=flat-square)ㅤㅤ![Security](https://img.shields.io/badge/Security-444444?style=flat-square)
 
-A simple, clean, private, and usable Firefox profile
-
 </div>
+
+---
 
 ## Features
 
@@ -39,3 +41,22 @@ A simple, clean, private, and usable Firefox profile
   Provides a clean, minimal new tab page.
 - **Disabled `<video>` autoplay**  
   Prevents `<video>` elements from playing automatically. *(Note: On some video sites, you may need to click pause and play again to start playback.)*
+
+### Browser Features
+- **Disable Telemetry**
+- **Disable Health Report**
+- **Disable Shield Studies**
+- **Disable Experiments**
+- **Disable Crash Reports**
+- **Opt out metadata updates**
+- **Disable Google safe browsing**
+- **Disable Malware Scan**
+- **Disable DNS over HTTPS**
+- **Disable preloading of the New Tab page**
+- **Disable about:addons' Get Add-ons panel**
+- **Disable check for captive portal**
+- **Disables playback of DRM-controlled HTML5 content**
+- **Disabled the Widewine Content Decryption Module provided by Google Inc.**
+- **Disabled Access to device sensor data**
+- **Disable Firefox suggest**
+- **Disable Javascript in PDF Viewer**
