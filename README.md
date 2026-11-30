@@ -5,11 +5,11 @@
 A simple, clean, private, and usable Firefox profile
 
 ![Firefox](https://img.shields.io/badge/Browser-Firefox-777777?style=flat-square&logo=firefoxbrowser&logoColor=white)
-![Minimal](https://img.shields.io/badge/Design-Minimal-777777?style=flat-square)
-![Clean](https://img.shields.io/badge/Experience-Clean-777777?style=flat-square)
+![Design](https://img.shields.io/badge/Minimal-Design-777777?style=flat-square)
+![Experience](https://img.shields.io/badge/Clean-Experience-777777?style=flat-square)
 ![Open Source](https://img.shields.io/badge/Open--Source-Yes-555555?style=flat-square&logo=github&logoColor=white)
 
-![Privacy](https://img.shields.io/badge/Privacy-444444?style=flat-square)ㅤㅤ![Security](https://img.shields.io/badge/Security-444444?style=flat-square)
+![Privacy](https://img.shields.io/badge/Privacy-555555?style=flat-square)ㅤㅤ ![Security](https://img.shields.io/badge/Security-555555?style=flat-square)
 
 </div>
 
@@ -43,6 +43,7 @@ A simple, clean, private, and usable Firefox profile
   Prevents `<video>` elements from playing automatically. *(Note: On some video sites, you may need to click pause and play again to start playback.)*
 
 ### Browser Features
+
 - **Disable Telemetry**
 - **Disable Health Report**
 - **Disable Shield Studies**
@@ -60,3 +61,49 @@ A simple, clean, private, and usable Firefox profile
 - **Disabled Access to device sensor data**
 - **Disable Firefox suggest**
 - **Disable Javascript in PDF Viewer**
+
+### Privacy
+
+- **Disabled Privacy Preserving Attribution**
+- **Block Cookies**
+- **Block Referer**
+- **Disabled the Offline Cache**
+- **Disable Link prefetching**
+- **Disabled Speculative Website Loading**
+- **Use a private container for new tab page thumbnails**
+- **Disable WebGL**
+- **Override Graphics Card Vendor and model strings in the WebGL API**
+- **Disable WebRTC**
+- **Disable the clipboardevents**
+
+### Website Tracking
+
+- **Enable Do-Not-Track (DNT)**
+- **Enable Global Privacy Control (GPC)**
+- **Enable Mozilla Tracking Protection**
+- **Disable Browser Pings**
+- **Disable TLS Session Identifiers**
+- **Disable Beacons**
+- **Disable the Battery API**
+- **Disable Media Device Queries**
+- **Disabled form autofill**
+- **Disable Video Statistics**
+- **Enable Query Parameter stripping**
+
+### Security
+
+- **Disable Automatic Updates**
+- **Show Punycode**
+
+### Addons
+
+- **Install CanvasBlocker Extension**
+- **Install the Privacy Badger Extension**
+- **Install uBlock Origin Extension**
+- **Install ClearURLs Extension**
+- **Explicitly Disable Greasemonkey User Tracking**
+
+
+### Enterprise Policies
+
+- **Disable Firefox Accounts**
