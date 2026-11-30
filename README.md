@@ -1,12 +1,10 @@
 <div align="center">
 
-# sleek-firefox-profile
+# ParanoidFox
 
-A simple, clean, private, and usable Firefox profile
+Privacy First Firefox Profile
 
 ![Firefox](https://img.shields.io/badge/Browser-Firefox-777777?style=flat-square&logo=firefoxbrowser&logoColor=white)
-![Design](https://img.shields.io/badge/Minimal-Design-777777?style=flat-square)
-![Experience](https://img.shields.io/badge/Clean-Experience-777777?style=flat-square)
 ![Open Source](https://img.shields.io/badge/Open--Source-Yes-555555?style=flat-square&logo=github&logoColor=white)
 
 ![Privacy](https://img.shields.io/badge/Privacy-555555?style=flat-square)ㅤㅤ ![Security](https://img.shields.io/badge/Security-555555?style=flat-square)
