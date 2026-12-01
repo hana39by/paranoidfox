@@ -24,7 +24,7 @@ Privacy First Firefox Profile
 - **Disabled Pocket Reading list**  
   Disables the Pocket Reading list by default.
 - **Disabled sponsored top sites**  
-  Disables [sponsored top sites](https://support.mozilla.org/en-US/kb/sponsor-privacy) introduced in Firefox 83 which are sponsored ads displayed as suggestions in the URL bar.
+  Disables [sponsored top sites](https://support.Mozilla.org/en-US/kb/sponsor-privacy) introduced in Firefox 83 which are sponsored ads displayed as suggestions in the URL bar.
 - **Disabled `about:config` warning**  
   Skips the warning prompt when opening `about:config`.
 - **Disabled URL trimming in the navigation bar**  
@@ -32,9 +32,9 @@ Privacy First Firefox Profile
 - **Disabled default browser check**  
   Prevents Firefox from checking if it is set as your default browser on startup.
 - **Disabled profile reset prompt**  
-  Stops Firefox from asking to reset your profile if the browser hasn't been used in a while (see [Bug #955950](https://bugzilla.mozilla.org/show_bug.cgi?id=955950)).
+  Stops Firefox from asking to reset your profile if the browser hasn't been used in a while (see [Bug #955950](https://bugzilla.Mozilla.org/show_bug.cgi?id=955950)).
 - **Disabled Heartbeat user ratings**  
-  Disables [Heartbeat](https://wiki.mozilla.org/Firefox/Shield/Heartbeat) user ratings introduced in Firefox 37 which ask users from time to time about their experience with Firefox.
+  Disables [Heartbeat](https://wiki.Mozilla.org/Firefox/Shield/Heartbeat) user ratings introduced in Firefox 37 which ask users from time to time about their experience with Firefox.
 - **Empty new tab page**  
   Provides a clean, minimal new tab page.
 - **Disabled `<video>` autoplay**  
@@ -62,7 +62,7 @@ Privacy First Firefox Profile
   DNS over HTTP (DoH), aka. Trusted Recursive Resolver (TRR), uses a server run by Cloudflare to resolve Hostnames, even when the system uses another (normal) DNS server. This disables it and sets the mode to explicit opt-out.
 - **Disabled preloading of the New Tab page**  
   Prevents Firefox from preloading the new tab page (with website thumbnails) in the background before it is even opened.
-- **Disabled `about:addons` Get Add-ons panel**  
+- **Disabled `about:Add-ons` Get Add-ons panel**  
   Disable the start page which recommends Add-ons uses google analytics.
 - **Disabled check for captive portal**  
   Prevents Firefox from checking for the presence of a captive portal on every startup because this involves traffic to Akamai.
@@ -79,35 +79,35 @@ Privacy First Firefox Profile
 
 ### Privacy
 
-- **Disabled Privacy Preserving Attribution**
+- **Disabled Privacy Preserving Attribution**  
   Disables the misleadingly named Privacy-Preserving Attribution, a tracking technique introduced in Firefox 128 in which the browser sends attribution data about ad views to advertisers.
-- **Block Cookies**
+- **Block Cookies**  
   Blocks all Cookies, Many sites will not work without cookies.
-- **Block Referer**
+- **Block Referer**  
   Always disables referer - Firefox tells a website, from which site your're coming (the so called referer). You can find more detailed settings in this ghacks article.
-- **Disabled DOM storage**
+- **Disabled DOM storage**  
   Disables DOM storage, which enables so called "supercookies". Some modern sites will not work (i.e. missing "save" functions).
-- **Disabled IndexedDB (breaks things)**
+- **Disabled IndexedDB (breaks things)**  
   IndexedDB is a way, websites can store structured data. This can be abused for tracking, too. Disabling causes problems when sites depend on it like Tweetdeck or Reddit and extensions that use it to store their data. 
-- **Disabled the Offline Cache**
+- **Disabled the Offline Cache**  
   Websites can store up to 500 MB of data in an offline cache, to be able to run even when there is no working internet connection. This could possibly be used to store an User ID.
-- **Session Store Privacy**
+- **Session Store Privacy**  
   Never stores extra session data like contents of forms, scrollbar positions, cookies, and POST data.
-- **Disabled Link pre fetching**
+- **Disabled Link pre fetching**  
   Stops Firefox from pre fetching the next site on some links and hence prevents the site being loaded even when you never click.
-- **Disabled Speculative Website Loading**
+- **Disabled Speculative Website Loading**  
   In some situations Firefox already starts loading web pages when the mouse pointer is over a link, i. e. before you actually click. This is to speed up the loading of web pages by a few milliseconds.
-- **Use a private container for new tab page thumbnails**
+- **Use a private container for new tab page thumbnails**  
   Loads the pages displayed on the new tab page in a private container when creating thumbnails.
-- **Disabled WebGL**
+- **Disabled WebGL**  
   Disables the WebGL function, to prevent fingerprinting with WebGL. Another issue is, that websites can (ab)use the full power of the graphics card. WebGL is part of some fingerprinting scripts used in the wild. Some interactive websites will not work, which are mostly games.
-- **Disabled WebRTC**
-  Disables the WebRTC function, which gives away your local ips. Some addons like uBlock origin provide settings to prevent WebRTC from exposing local ips without disabling WebRTC. This can break google meet camera or microphone access.
-- **Disabled the clipboard events**
+- **Disabled WebRTC**  
+  Disables the WebRTC function, which gives away your local ips. Some Add-ons like uBlock origin provide settings to prevent WebRTC from exposing local ips without disabling WebRTC. This can break google meet camera or microphone access.
+- **Disabled the clipboard events**  
   Disables that websites can get notifications if you copy, paste, or cut something from a web page which lets them know which part of the page had been selected. This can break pasting copied images.
-- **Disabled Search Suggestions**
+- **Disabled Search Suggestions**  
   Firefox suggests search terms in the search field. This will send everything typed or pasted in the search field to the chosen search engine, even when you did not press enter. Disabling Search Suggestions prevents Firefox from doing so.
-- **Disabled Search Keyword**
+- **Disabled Search Keyword**    
   When you mistype some URL, Firefox starts a search even from URL bar. This feature is useful for quick searching, but may harm your privacy, when it's unintended.
 - **Disabled Fixup URls**  
    When you type "something" in the URl Bar and press enter, Firefox tries "something.com", if Fixup URLs is enabled.
@@ -115,31 +115,82 @@ Privacy First Firefox Profile
 ### Website Tracking
 
 - **Enable Do-Not-Track (DNT)**  
+  With the do not track feature, you tell websites, that you do not want to be tracked. Most websites ignore this, so you need other privacy options as well, but some privacy-friendly web analytics tools honor it and store less data. Firefox sends the DNT header by default only in private mode, so enabling it adds a bit to the browser fingerprint and sites may assume the you're using private mode.
 - **Enable Global Privacy Control (GPC)**  
+  Similar to Do-Not-Track, Global Privacy Control is a way to tell websites that you do not want to be tracked. Like DNT, it only helps if sites implement it, and it adds a bit to the browser fingerprint, but in some countries it may carry more legal weight than Do-Not-Track.
 - **Enable Mozilla Tracking Protection**  
+  Firefox has a builtin tracking protection, which blocks a list of known tracking sites.
+- **Enable first party isolation**  
+  FPI works by separating cookies on a per-domain basis. In this way tracking networks won't be able to locate the same cookie on different sites. Note that this might break third-party logins.  
 - **Disable Browser Pings**  
+  Prevents Firefox from sending "ping" requests, when a website requests to be informed when a user clicks on a link. 
 - **Disable TLS Session Identifiers**  
+   Disables TLS which allows for session identifiers, which speed up the session resumption when a connection was lost. These identifiers can be used for tracking.
 - **Disable Beacons**  
+  Disables the Beacon feature which allows websites to send tracking data after you left the website.
 - **Disable the Battery API**  
+  Prevents Firefox from allowing websites to read the charge level of the battery which is used for fingerprinting.
 - **Disable Media Device Queries**  
-- **Disabled form autofill**  
+  Prevents websites from accessing information about webcam and microphone (possible fingerprinting).
+- **Disabled form auto fill**  
+  Disables automatic form filling until you click on the field, Automatically filled form fields are used for fingerprinting. 
 - **Disable Video Statistics**  
+  Prevents websites from measuring video performance (possible fingerprinting). See Mozilla Bug 654550.
 - **Enable Query Parameter stripping**  
+  Firefox 102 introduced query parameter stripping like `utm_source`. Enabled by default with Strict Enhanced Tracking Protection.
 
 ### Security
 
 - **Disable Automatic Updates**  
+  Updates are no longer installed automatically. You will still be notified when an update is available and can install it. Avoids getting a new (maybe Add-on incompatible) version.
+- **Disable searching for updates**  
+  Disables searching for updates. This only works with the enterprise policy download.
+- **Disable extension blocklist from Mozilla**  
+The extension blocklist is used by Mozilla to deactivate individual Add-ons in the browser, but as a side effect it gives Mozilla the ultimate control to disable any extension. Caution: When you disable the blocklist, you may keep using known malware Add-ons.
+- **Enable HTTPS only mode**  
+  Allows connections only to sites that use the HTTPS protocol.
 - **Show Punycode**  
+  This helps to protect against possible character spoofing.
 
-### Addons
+### Add-ons
 
-- **Install CanvasBlocker Extension**  
-- **Install the Privacy Badger Extension**  
-- **Install uBlock Origin Extension**  
-- **Install ClearURLs Extension**  
+- **CanvasBlocker**  
+  Blocks the JS-API for the `<canvas>` element to prevent Canvas-Fingerprinting.
+- **Privacy Badger**  
+  The Privacy Badger Add-on automatically detects trackers and blocks them. You can manually block and unblock URLs as well.
+- **uBlock Origin**  
+  Efficient blocker, which does not only block ads, but also supports Anti-Tracking and Anti-Malware Blocklists
+- **Cookie Autodelete**  
+  The extension allows you to automatically delete the cookies of a site when you close the tab.
+- **uMatrix**  
+  A content blocker for advanced users, which blocks requests to third party domains. Big privacy gain, but you will need to configure exception rules for many sites.
+- **Decentraleyes**  
+  Emulates Content Delivery Networks locally by intercepting requests, finding the required resource, and injecting it into the environment.
+- **ClearURLs**  
+  This Add-on will automatically remove tracking elements from URLs to help protect your privacy when browsing through the Internet.
+- **Temporary Containers**  
+  Allows you to open tabs, websites, and links in automatically managed disposable containers.
+- **Firefox Multi-Account Containers**  
+  Allows you to create containers for specific websites.
 - **Explicitly Disable Greasemonkey User Tracking**  
-
+  Greasemonkey has a (currently opt-in) function to submit user stats. This explicitely disables it, in case that it will become opt-out in the future.
 
 ### Enterprise Policies
 
-- **Disable Firefox Accounts**
+- **Disabled PDF viewer**  
+  *(enterprise policy download only)*
+- **Disabled Firefox Accounts**  
+  Disable features related to Firefox accounts.  
+  *(enterprise policy download only)*
+- **Disabled form and search history**  
+  *(enterprise policy download only)*
+- **Show the Menu Bar by default**  
+  Display the menu bar by default instead of only when the Alt key is pressed.  
+  *(enterprise policy download only)*
+- **Show the bookmarks toolbar by default**  
+  *(enterprise policy download only)*
+- **Disabled the new tab page**  
+  *(enterprise policy download only)*
+- **Disable system Add-on update**  
+  Disables installation and updating of system Add-ons by Firefox.  
+  *(enterprise policy download only)*
