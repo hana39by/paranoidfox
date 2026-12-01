@@ -2,7 +2,7 @@
 
 # ParanoidFox
 
-Privacy First Firefox Profile
+The Privacy First Firefox Profile
 
 ![Firefox](https://img.shields.io/badge/Browser-Firefox-777777?style=flat-square&logo=firefoxbrowser&logoColor=white)
 ![Open Source](https://img.shields.io/badge/Open--Source-Yes-555555?style=flat-square&logo=github&logoColor=white)
@@ -12,6 +12,18 @@ Privacy First Firefox Profile
 </div>
 
 ---
+
+## About
+
+You data is being harvested at an alarming rate, from your Internet Service Provider, your Operating System, the Websites you browse.
+
+We have the basic human right to privacy, yet the moment we boot up our computer or turn on our smartphone, it is assumed by the government, companies, even the hardware itself that we do not care about being tracked.
+
+This can lead into the slippery slope of even if you do nothing wrong, you eventually might, and when you do there is a whole file of likes / dislikes, opinions, and lifestyle choices, that while not illegal now, might change.
+
+Even more so, you would not give your passwords, you browser history, your deepest secrets to family or friends all of the time. Yet when online we tend to forget that everyone we see or not see are complete strangers, they can be anyone.
+
+**ParanoidFox** is an attempt to take back some if not all of that control designed to minimize telemetry, reduce tracking, limit unnecessary network activity, and give users greater control over their browsing environment. Consider **ParanoidFox** as the starting point, not the destination.  
 
 ## Features
 
