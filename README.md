@@ -7,8 +7,6 @@ The Privacy First Firefox Profile
 ![Firefox](https://img.shields.io/badge/Browser-Firefox-777777?style=flat-square&logo=firefoxbrowser&logoColor=white)
 ![Open Source](https://img.shields.io/badge/Open--Source-Yes-555555?style=flat-square&logo=github&logoColor=white)
 
-![Privacy](https://img.shields.io/badge/Privacy-555555?style=flat-square)ㅤㅤ ![Security](https://img.shields.io/badge/Security-555555?style=flat-square)
-
 </div>
 
 ---
