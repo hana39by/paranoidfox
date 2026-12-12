@@ -199,3 +199,27 @@ Even more so, you would not give your passwords, you browser history, your deepe
 - **Disable system Add-on update**  
   Disables installation and updating of system Add-ons by Firefox.  
   *(enterprise policy download only)*
+
+## Installation
+- **Add a new Firefox profile**
+  
+  ```bash
+  firefox -no-remote -ProfileManager
+  ```
+  
+- **Create a new profile**
+- **Start Firefox**
+- **On a new tab page enter `about:support` into the URL bar and press enter**
+- **Open the Profile Directory by clicking the Open Directory button**
+- **Quit Firefox**
+- **Delete everything from the Profile Directory**
+- **Copy the [profile](./profile/) folder into the directory**
+  
+  *Optional: Copy the [enterprise_policy](./enterprise_policy/) folder into the Firefox installation Directory*
+- **Start Firefox again**
+  
+  ```bash
+  firefox -no-remote -P profilename
+  ```
+  
+- **Open the addon manager and update the extensions**
